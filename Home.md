@@ -32,4 +32,6 @@ Posteriormente crearemos el cubo para que pueda leer nuestras dimensiones, proce
 [Configuraciones de errores SQL Server Analysis Services y Reporting Service](https://youtu.be/QJfDG95jDbI) Creditos a: Luciano Gutierrez
 
 
+
+
   
