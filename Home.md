@@ -29,7 +29,8 @@ Posterior a eso deberas crear las vistas de tu proyecto, pasando los parametros 
 Una vez teniendo estas dos partes, vamos a crear las dimensiones que conformaran a nuestro cubo, para ello deberemos crear una por una, asi nos aseguramos de que nuestras dimensiones lleven los datos que se estan solicitando.
 Posteriormente crearemos el cubo para que pueda leer nuestras dimensiones, procesamos el cubo y luego ejecutamos (aqui pueden surgir muchos errores de ejecucion o de procesamiento, para ello dejare un video donde se explicara paso a paso desde la solucion de errores mas comunes hasta los errores de usuario).
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/QJfDG95jDbI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+[Configuraciones de errores SQL Server Analysis Services y Reporting Service](https://youtu.be/QJfDG95jDbI)
+
 Creditos: 
 Luciano Gutierrez 
   
